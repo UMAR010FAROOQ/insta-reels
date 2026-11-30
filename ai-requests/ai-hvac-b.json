@@ -1,0 +1,36 @@
+{
+ "dtype": "fp16",
+ "h": 832,
+ "w": 480,
+ "frames": 53,
+ "steps": 30,
+ "cfg": 5.0,
+ "fps": 16,
+ "clips": [
+  {
+   "name": "01ai",
+   "seed": 100,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie lying on his back under a gas furnace in a dim basement at dawn, working with a wrench and a headlamp, breath visible from the cold, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "03ai",
+   "seed": 102,
+   "prompt": "a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater standing in a cold kitchen holding a baby wrapped in a blanket, talking worriedly on her phone, frost on the window behind her, early morning blue light, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "05ai",
+   "seed": 104,
+   "prompt": "a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater on the phone looking apologetic and awkward, saying sorry, at her front door, another repair van parked in the driveway behind, winter morning, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "07ai",
+   "seed": 106,
+   "prompt": "close-up of hands in work gloves holding a smartphone, a text message notification pops up on the screen, inside a basement with tools in background, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "09ai",
+   "seed": 108,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie at a suburban front door shaking hands with a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater who is smiling, snowy porch, morning light, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  }
+ ]
+}
