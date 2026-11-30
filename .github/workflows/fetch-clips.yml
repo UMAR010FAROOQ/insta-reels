@@ -45,7 +45,7 @@ jobs:
           PY
             done < "$req"
             # clips go to a throwaway branch (deleted after the reel is rendered) so main stays small
-            git checkout -q --orphan "clips-$name"; git rm -rq --cached . ; git add "clips/$name"
+            git checkout -q --orphan "clips-$name"; git rm -rq --cached . ; git add -f "clips/$name"
             git commit -qm "clips $name"; git push -qf origin "clips-$name"
             git checkout -q -f main; rm -rf "clips/$name"
             mkdir -p requests/done; git mv "$req" "requests/done/$name.txt"
