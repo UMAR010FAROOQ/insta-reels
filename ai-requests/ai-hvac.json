@@ -1,0 +1,61 @@
+{
+ "dtype": "fp16",
+ "h": 832,
+ "w": 480,
+ "frames": 53,
+ "steps": 30,
+ "cfg": 5.0,
+ "fps": 16,
+ "clips": [
+  {
+   "name": "01ai",
+   "seed": 100,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie lying on his back under a gas furnace in a dim basement at dawn, working with a wrench and a headlamp, breath visible from the cold, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "02ai",
+   "seed": 101,
+   "prompt": "close-up of a smartphone buzzing and lighting up with an incoming call on top of a red metal toolbox in a basement, a gloved hand reaching for it but too busy, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "03ai",
+   "seed": 102,
+   "prompt": "a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater standing in a cold kitchen holding a baby wrapped in a blanket, talking worriedly on her phone, frost on the window behind her, early morning blue light, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "04ai",
+   "seed": 103,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie sitting in the driver seat of a white work van, calling on his phone with a hopeful face, snowy suburban street outside, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "05ai",
+   "seed": 104,
+   "prompt": "a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater on the phone looking apologetic and awkward, saying sorry, at her front door, another repair van parked in the driveway behind, winter morning, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "06ai",
+   "seed": 105,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie smiling confidently and looking at his smartphone, standing next to his work van in a snowy driveway, bright winter sun, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "07ai",
+   "seed": 106,
+   "prompt": "close-up of hands in work gloves holding a smartphone, a text message notification pops up on the screen, inside a basement with tools in background, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "08ai",
+   "seed": 107,
+   "prompt": "a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater smiling with relief while reading a text on her phone on the couch, baby asleep beside her, warm living room, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "09ai",
+   "seed": 108,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie at a suburban front door shaking hands with a young American mother in her early 30s with brown hair in a messy bun, cream knit sweater who is smiling, snowy porch, morning light, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  },
+  {
+   "name": "10ai",
+   "seed": 109,
+   "prompt": "a 35-year-old American HVAC technician with a short brown beard, navy work shirt with a small patch, gray beanie laughing with a coworker in the back of a work van full of tools and ducts, friendly moment, winter daylight, photorealistic, cinematic vertical shot, natural light, shallow depth of field, 35mm film look, realistic skin"
+  }
+ ]
+}
