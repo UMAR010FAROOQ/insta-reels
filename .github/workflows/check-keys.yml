@@ -1,0 +1,23 @@
+name: Check API keys
+on:
+  push:
+    paths: ['checks/*.txt']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pixabay key
+        env: { PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}" }
+        run: |
+          [ -n "$PIXABAY_API_KEY" ] || { echo "PIXABAY_API_KEY missing"; exit 1; }
+          code=$(curl -s -o /tmp/p.json -w '%{http_code}' "https://pixabay.com/api/videos/?key=$PIXABAY_API_KEY&q=roof&per_page=3")
+          echo "Pixabay HTTP $code, hits: $(python3 -c "import json;print(json.load(open('/tmp/p.json')).get('totalHits'))" 2>/dev/null)"
+          [ "$code" = 200 ]
+      - name: Kaggle token
+        env: { KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}" }
+        run: |
+          [ -n "$KAGGLE_API_TOKEN" ] || { echo "KAGGLE_API_TOKEN missing"; exit 1; }
+          case "$KAGGLE_API_TOKEN" in KGAT_*) echo "token format OK (KGAT_...)";; *) echo "token does not start with KGAT_ (maybe the 'export ...=' part was pasted too)"; exit 1;; esac
+          pip install -q "kaggle>=1.8.0"
+          kaggle --version
+          kaggle kernels list --mine --page-size 5 && echo "Kaggle auth OK"
