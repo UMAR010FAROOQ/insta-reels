@@ -1,0 +1,105 @@
+{
+ "slug": "d1207-rebook",
+ "clips": "/home/claude/insta-reels/clips/d1207-rebook",
+ "lang": "en-us",
+ "tail": 1.8,
+ "top": "",
+ "voices": {
+  "A": [
+   "af_aoede",
+   1.12
+  ]
+ },
+ "music": {
+  "bpm": 114,
+  "root": 56,
+  "mode": "major",
+  "seed": 167,
+  "energy": 0.66
+ },
+ "cta": [
+  "Send this to a barber or salon",
+  "owner with empty chairs"
+ ],
+ "lines": [
+  {
+   "say": "Eight haircuts a year. He came in twice.",
+   "cap": "8 haircuts a year. He came in twice.",
+   "label": "8 CUTS. CAME IN 2.",
+   "hl": [
+    "twice."
+   ],
+   "clip": "../d1207c/05c_378909",
+   "off": 3.5,
+   "cx": 0.4
+  },
+  {
+   "say": "At forty dollars a cut, that's two hundred forty, gone.",
+   "cap": "At $40 a cut, that's $240, gone.",
+   "label": "-$240",
+   "hit": true,
+   "hl": [
+    "$240,"
+   ],
+   "clip": "02d_29917",
+   "off": 1.0,
+   "cx": 0.8
+  },
+  {
+   "say": "Here's why regulars drift away.",
+   "label": "3 REASONS",
+   "hit": true,
+   "clip": "../d1207b/02d_39767",
+   "off": 1.0,
+   "cx": 0.5
+  },
+  {
+   "say": "One. Nobody tells them they're due.",
+   "label": "1. NO REMINDER",
+   "clip": "../d1207b/03a_4952",
+   "off": 1.0,
+   "cx": 0.6
+  },
+  {
+   "say": "Two. They leave without booking the next one.",
+   "label": "2. NO NEXT VISIT",
+   "clip": "../d1207b/04b_11285",
+   "off": 1.0,
+   "cx": 0.55
+  },
+  {
+   "say": "Three. Another shop texted them first.",
+   "label": "3. THEY TEXTED FIRST",
+   "clip": "../d1207c/05b_58444",
+   "off": 1.0,
+   "cx": 0.3
+  },
+  {
+   "say": "The fix: at week five, they get a text with your booking link.",
+   "label": "WEEK 5: AUTO TEXT",
+   "hit": true,
+   "gap": 0.2,
+   "hl": [
+    "week",
+    "five,"
+   ],
+   "clip": "../d1207c/02c_129426",
+   "off": 1.0,
+   "cx": 0.5
+  },
+  {
+   "say": "One tap, and they're back in your chair.",
+   "label": "BOOKED",
+   "clip": "../d1207c/05d_378906",
+   "off": 1.0,
+   "cx": 0.5
+  },
+  {
+   "say": "Send this to a barber or salon owner with empty chairs.",
+   "gap": 0.3,
+   "clip": "../d1207b/02c_101958",
+   "off": 1.0,
+   "cx": 0.5
+  }
+ ]
+}
