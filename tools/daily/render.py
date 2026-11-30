@@ -15,7 +15,8 @@ for i, L in enumerate(lines):
 def decode(L, dur):
     cx = L.get('cx', .5); cy = L.get('cy', .5)
     vf = (f"scale={BW}:{BH}:force_original_aspect_ratio=increase,crop={BW}:{BH}:(iw-{BW})*{cx}:(ih-{BH})*{cy},fps={FPS},"
-          "eq=contrast=1.07:saturation=1.1,colorbalance=rs=0.04:gs=0.01:bs=-0.04")
+          "eq=contrast=1.07:saturation=1.1,colorbalance=rs=0.04:gs=0.01:bs=-0.04"
+          + (",unsharp=5:5:0.9:5:5:0.0" if spec.get('sharpen') else ""))
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(L.get('off', 0.5)), '-stream_loop', '-1', '-i', CL + L['clip'] + '.mp4',
                           '-t', str(dur + .3), '-vf', vf, '-frames:v', str(int(dur * FPS) + 3), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                          capture_output=True, check=True).stdout

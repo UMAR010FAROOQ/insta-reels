@@ -21,3 +21,4 @@
 | 2026-12-05 05:00 | saturday-night | POV skit (plumber, night off) | am_onyx 1.15 | 98/57/major/142 | 51807 172686 3176 253997 115 34818 237643 3180 180728 172667 46637 | POV plumber, Saturday night, lets it ring, job gone Monday |
 | 2026-12-06 05:00 | med-spa-11pm | speed-to-lead story (med spa, 19 s) | af_jessica 1.1 | 108/59/minor/151 | 169446 135152 29916 3172 83868 151297 21147 | 11 PM inquiry. 10 AM reply. $600 gone |
 | 2026-12-07 05:00 | rebook | checklist: 3 reasons (barber/salon rebooking, 21 s) | af_aoede 1.12 | 114/56/major/167 | 378909 29917 39767 4952 11285 58444 129426 378906 101958 | 8 haircuts a year. He came in twice. -$240 |
+| 2026-11-30 (test) | ai-test-hvac-pov | POV skit, ALL AI shots (Wan on Kaggle) | am_michael/af_heart | 104/55/minor/207 | AI: 01ai-10ai | POV HVAC tech, 6 AM, -$1,800 |
