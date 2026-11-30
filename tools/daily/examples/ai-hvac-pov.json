@@ -1,0 +1,106 @@
+{
+ "slug": "ai-hvac-pov",
+ "clips": "/home/claude/insta-reels/clips/ai-hvac",
+ "voices": {
+  "A": [
+   "am_michael",
+   1.1
+  ],
+  "B": [
+   "af_heart",
+   1.08
+  ]
+ },
+ "lang": "en-us",
+ "music": {
+  "bpm": 104,
+  "root": 55,
+  "mode": "minor",
+  "seed": 207,
+  "energy": 0.7
+ },
+ "top": "POV: you're an HVAC tech",
+ "cta": [
+  "Send this to an HVAC tech",
+  "who can't answer mid-job"
+ ],
+ "lines": [
+  {
+   "say": "Six AM. Ten below outside. You're already under a furnace.",
+   "cap": "6 AM. -10\u00b0 outside. You're already under a furnace.",
+   "label": "POV",
+   "clip": "01ai",
+   "off": 0.0
+  },
+  {
+   "say": "Your phone buzzes. You can't answer.",
+   "clip": "02ai",
+   "off": 0.0
+  },
+  {
+   "say": "Hi, our heat is out and we have a baby. Please call back.",
+   "who": "B",
+   "cap": "\"Hi, our heat is out and we have a baby. Please call back.\"",
+   "clip": "03ai",
+   "off": 0.0
+  },
+  {
+   "say": "You call back at nine.",
+   "label": "+3 HRS",
+   "clip": "04ai",
+   "gap": 0.3,
+   "off": 0.0
+  },
+  {
+   "say": "Oh. Someone already came.",
+   "who": "B",
+   "cap": "\"Oh. Someone already came.\"",
+   "label": "-$1,800",
+   "hit": true,
+   "clip": "05ai",
+   "off": 0.0
+  },
+  {
+   "say": "Here's what fixes it.",
+   "label": "THE FIX",
+   "hit": true,
+   "clip": "06ai",
+   "gap": 0.3,
+   "off": 0.0
+  },
+  {
+   "say": "Missed call? She gets a text back in seconds.",
+   "label": "TEXT-BACK",
+   "hl": [
+    "seconds."
+   ],
+   "clip": "07ai",
+   "off": 0.0
+  },
+  {
+   "say": "Thank you! Can you come at ten?",
+   "who": "B",
+   "cap": "\"Thank you! Can you come at 10?\"",
+   "clip": "08ai",
+   "off": 0.0
+  },
+  {
+   "say": "She books. You show up. The job is yours.",
+   "hl": [
+    "yours."
+   ],
+   "clip": "09ai",
+   "off": 0.0
+  },
+  {
+   "say": "Send this to an HVAC tech who can't answer mid-job.",
+   "clip": "10ai",
+   "gap": 0.3,
+   "off": 0.0
+  }
+ ],
+ "tail": 1.8,
+ "sharpen": true,
+ "label_y": 440,
+ "label_size": 130
+}
