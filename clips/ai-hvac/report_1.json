@@ -1,0 +1,32 @@
+[
+ {
+  "name": "02ai",
+  "gpu": 1,
+  "secs": 889.6,
+  "ok": true
+ },
+ {
+  "name": "04ai",
+  "gpu": 1,
+  "secs": 898.7,
+  "ok": true
+ },
+ {
+  "name": "06ai",
+  "gpu": 1,
+  "secs": 898.2,
+  "ok": true
+ },
+ {
+  "name": "08ai",
+  "gpu": 1,
+  "secs": 898.2,
+  "ok": true
+ },
+ {
+  "name": "10ai",
+  "gpu": 1,
+  "secs": 897.8,
+  "ok": true
+ }
+]
