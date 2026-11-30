@@ -1,0 +1,50 @@
+name: AI clips on Kaggle
+on:
+  push:
+    paths: ['ai-requests/*.json']
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Run on Kaggle GPU
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          set -e
+          pip install -q "kaggle>=1.8.0"
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          shopt -s nullglob
+          for req in ai-requests/*.json; do
+            name=$(basename "$req" .json)
+            mkdir -p /tmp/k && rm -rf /tmp/k/* /tmp/out && mkdir -p /tmp/out
+            python3 - "$req" <<'PY'
+          import json, sys
+          job = json.load(open(sys.argv[1]))
+          src = open('tools/ai/kernel_template.py').read().replace('__JOB__', json.dumps(job), 1)
+          open('/tmp/k/kernel.py', 'w').write(src)
+          json.dump({"id": "umar010farooq/insta-reels-ai", "title": "insta-reels-ai", "code_file": "kernel.py",
+                     "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True,
+                     "enable_internet": True, "dataset_sources": [], "competition_sources": [], "kernel_sources": []},
+                    open('/tmp/k/kernel-metadata.json', 'w'))
+          PY
+            kaggle kernels push -p /tmp/k
+            sleep 60
+            for i in $(seq 1 300); do
+              st=$(kaggle kernels status umar010farooq/insta-reels-ai 2>&1 | tail -1); echo "$(date +%T) $st"
+              case "$st" in *COMPLETE*|*complete*|*ERROR*|*error*|*CANCEL*|*cancel*) break;; esac
+              sleep 60
+            done
+            kaggle kernels output umar010farooq/insta-reels-ai -p /tmp/out || true
+            ls -la /tmp/out /tmp/out/out 2>/dev/null || true
+            mkdir -p "clips/$name"; cp /tmp/out/out/* "clips/$name/" 2>/dev/null || true; cp /tmp/out/*.log "clips/$name/kaggle.log" 2>/dev/null || true
+            git checkout -q --orphan "clips-$name"; git rm -rq --cached . ; git add -f "clips/$name"
+            git commit -qm "AI clips $name"; git push -qf origin "clips-$name"
+            git checkout -q -f main; rm -rf "clips/$name"
+            mkdir -p ai-requests/done; git mv "$req" "ai-requests/done/$name.json"
+            git commit -qm "AI clips generated: $name (branch clips-$name)"; git pull -q --rebase origin main; git push -q origin main
+          done

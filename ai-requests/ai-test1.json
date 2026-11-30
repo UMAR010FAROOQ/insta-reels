@@ -1,0 +1,4 @@
+{"dtype": "fp16", "h": 832, "w": 480, "frames": 49, "steps": 30, "cfg": 5.0, "fps": 16,
+ "clips": [
+  {"name": "01ai", "seed": 7, "prompt": "Cinematic vertical shot of a roofer in a hard hat and work gloves kneeling on a sunny asphalt-shingle roof of a suburban American house, his phone buzzing in his shirt pocket, he glances down at it, warm golden hour light, shallow depth of field, realistic, 4k film look"}
+ ]}
